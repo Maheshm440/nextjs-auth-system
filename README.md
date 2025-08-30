@@ -10,7 +10,7 @@ A clean, assignment-style **Next.js** project using **API routes**, **MongoDB**,
 
 ---
 
-## 📦 Tech
+## Tech
 - **Next.js (Pages Router)** – API routes in `pages/api/*`
 - **MongoDB (Node driver)** – simple and fast
 - **bcryptjs** – pure JS password hashing (no native build)
@@ -18,7 +18,7 @@ A clean, assignment-style **Next.js** project using **API routes**, **MongoDB**,
 
 ---
 
-## 🧪 Quick Start
+## Quick Start
 
 1. **Install deps**
    ```bash
@@ -45,21 +45,21 @@ A clean, assignment-style **Next.js** project using **API routes**, **MongoDB**,
 
 ---
 
-## 🧰 Scripts
+## Scripts
 - `npm run dev` – start dev server
 - `npm run build` – build for production
 - `npm start` – start production build
 
 ---
 
-## 🔐 Notes
+## Notes
 - Passwords are stored **hashed** with bcryptjs (10 rounds).
 - JWT is sent as an **httpOnly** cookie (SameSite=Lax, Secure in production).
 - Basic validation prevents duplicate emails and enforces a minimum password length.
 
 ---
 
-## 🚀 Push to GitHub
+## Push to GitHub
 
 ```bash
 git init
@@ -73,7 +73,7 @@ gh repo create nextjs-auth-system --public --source=. --remote=origin --push
 
 ---
 
-## 🧭 Endpoints
+## Endpoints
 - `POST /api/auth/register` – create account
 - `POST /api/auth/login` – login and set cookie
 - `POST /api/auth/logout` – clear cookie
